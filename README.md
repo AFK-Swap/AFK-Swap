@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm Fahmidur Islam Swapnil (AFK-Swap)
+# Hi there! 👋 I'm Fahmidur Iqbal Swapnil (AFK-Swap)
 
 ## 🎓 About Me
 - **Computer Science Student** at BRAC University

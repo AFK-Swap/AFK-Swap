@@ -10,15 +10,12 @@
 
 I'm a passionate Computer Science student at **BRAC University** with a strong focus on **blockchain technology** and **decentralized systems**. Currently exploring the fascinating world of **Self-Sovereign Identity (SSI)** and modern web development.
 
-As a **Student Tutor for Algorithm Course** at BRAC University, I help fellow students master fundamental algorithms and computational thinking while continuously expanding my own technical expertise.
-
 ---
 
 ## 🏆 **Academic Background**
 
 - 🏫 **Institution**: BRAC University, Dhaka
 - 📚 **Specialization**: Blockchain Technology & Decentralized Systems
-- 👨‍🏫 **Role**: Student Tutor - Algorithm Course (September 2024 - Present)
 
 ---
 
@@ -84,16 +81,12 @@ As a **Student Tutor for Algorithm Course** at BRAC University, I help fellow st
 - **Self-Sovereign Identity (SSI)** - Decentralized identity management
 - **Metaverse Technologies** - Virtual world integration with blockchain
 - **Blockchain Applications** - Real-world implementation of decentralized systems
-- **Computer Graphics** - 3D rendering and physics simulation
-- **AI Integration** - Enhancing user experiences with intelligent systems
 
 ---
 
 ## 📊 **GitHub Stats**
 
 <div align="center">
-  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AFK-Swap&show_icons=true&theme=radical&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AFK-Swap&layout=compact&theme=radical&hide_border=true)
 
@@ -113,9 +106,7 @@ As a **Student Tutor for Algorithm Course** at BRAC University, I help fellow st
 ## 📫 **Let's Connect!**
 
 - 📧 **Email**: [fahmidur.i.swapnil@gmail.com](mailto:fahmidur.i.swapnil@gmail.com)
-- 💼 **LinkedIn**: [Connect with me](https://linkedin.com/in/fahmidur-swapnil)
 - 🎓 **University**: BRAC University, Computer Science & Engineering
-- 📍 **Location**: Dhaka, Bangladesh
 
 ---
 
